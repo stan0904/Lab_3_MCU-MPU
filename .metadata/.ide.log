@@ -1,0 +1,12 @@
+2025-10-24 23:41:16,766 [INFO] Activator:177 - 
+
+
+2025-10-24 23:41:16,767 [INFO] Activator:178 - !SESSION log4j initialized
+2025-10-24 23:43:34,270 [INFO] RetryExec:97 - I/O exception (java.net.SocketException) caught when processing request to {s}->https://download.eclipse.org:443: Socket operation on nonsocket: configureBlocking
+2025-10-24 23:43:34,280 [INFO] RetryExec:113 - Retrying request to {s}->https://download.eclipse.org:443
+2025-10-24 23:43:44,660 [INFO] Activator:177 - 
+
+
+2025-10-24 23:43:44,666 [INFO] Activator:178 - !SESSION log4j initialized
+2025-10-24 23:45:53,308 [ERROR] ApiDbMcu:1508 - Can't use Application install path:
+2025-10-24 23:45:56,002 [WARN] RulesReader:59 - Compatibility file://mcu/compatibility.xml not found
